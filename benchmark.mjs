@@ -169,18 +169,18 @@ const buildTools = [
     "Rsbuild 1.0.5",
     6532,
     "start:rsbuild",
-    /in\s*(.+?)(m?s)/,
+    /built in\s*(.+?)(m?s)/,
     "build:rsbuild",
-    /in\s*(.+?)(m?s)/,
+    /built in\s*(.+?)(m?s)/,
     "@rsbuild/core/bin/rsbuild.js"
   ),
   new BuildTool(
     "Rsbuild 1.0.5 (Hot)",
     6532,
     "start:rsbuild",
-    /in\s*(.+?)(m?s)/,
+    /built in\s*(.+?)(m?s)/,
     "build:rsbuild",
-    /in\s*(.+?)(m?s)/,
+    /built in\s*(.+?)(m?s)/,
     "@rsbuild/core/bin/rsbuild.js",
     true
   ),
